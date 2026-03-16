@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Ліцей №30 м. Житомир</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Ліцей №30 м. Житомир</h1>
+    <p>Освітній простір для розвитку та успіху</p>
+  </header>
+
+  <nav>
+    <a href="#about">Про ліцей</a>
+    <a href="#news">Новини</a>
+    <a href="#gallery">Галерея</a>
+    <a href="#schedule">Розклади</a>
+    <a href="#contacts">Контакти</a>
+  </nav>
+
+  <section id="about">
+    <h2>Про ліцей</h2>
+    <p>Ліцей №30 міста Житомира — сучасний навчальний заклад, що забезпечує якісну освіту та розвиток учнів.</p>
+  </section>
+
+  <section id="news">
+    <h2>Новини</h2>
+    <ul>
+      <li>📢 Відкриття нового STEM-кабінету.</li>
+      <li>🏆 Перемога учнів у міській олімпіаді.</li>
+      <li>🎉 Підготовка до святкування Дня ліцею.</li>
+    </ul>
+  </section>
+
+  <section id="gallery">
+    <h2>Галерея</h2>
+    <p>Тут можна розмістити фотографії учнів та заходів.</p>
+    <button onclick="showMessage()">Натисни мене</button>
+  </section>
+
+  <section id="schedule">
+    <h2>Розклади на 17.03.2026</h2>
+    <p>Оберіть клас:</p>
+    <select onchange="showSchedule(this.value)">
+      <option value="">-- Виберіть клас --</option>
+      <option value="8А">8-А</option>
+      <option value="8В">8-В</option>
+      <option value="9В">9-В</option>
+      <option value="10А">10-А</option>
+      <option value="11А">11-А</option>
+    </select>
+    <div id="schedule-output"></div>
+  </section>
+
+  <section id="contacts">
+    <h2>Контакти</h2>
+    <p>📍 Адреса: Шкільний провулок, 4, Житомир, Житомирська область, 10002</p>
+    <p>📞 Телефон: 0412 330 903</p>
+    <p>✉ Email: </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Ліцей №30 м. Житомир</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
